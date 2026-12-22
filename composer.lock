@@ -7,7 +7,7 @@
     "content-hash": "a98f69ea044a44d7f0ab0003f48ff153",
     "packages": [
         {
-            "name": "danil/pizza-library",
+            "name": "vanya/pizza-library",
             "version": "dev-main",
             "dist": {
                 "type": "path",

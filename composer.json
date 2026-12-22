@@ -1,5 +1,5 @@
 {
-    "name": "danil/pizza-project",
+    "name": "vanya/pizza-project",
     "description": "Пример использования библиотеки danil/pizza-library",
     "type": "project",
     "require": {
