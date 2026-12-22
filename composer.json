@@ -1,10 +1,10 @@
 {
     "name": "danil/pizza-project",
-    "description": "Пример использования библиотеки danil/pizza-library",
+    "description": "Пиццерия: дочерние классы пицц и магазина на основе danil/pizza-library",
     "type": "project",
     "require": {
         "php": ">=8.1",
-        "danil/pizza-library": "@dev"
+        "danil/pizza-library": "*"
     },
     "repositories": [
         {
@@ -14,5 +14,10 @@
                 "symlink": false
             }
         }
-    ]
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
 }
